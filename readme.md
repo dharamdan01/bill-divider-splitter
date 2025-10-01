@@ -25,7 +25,7 @@ This app helps users quickly **split bills**, **add tips (predefined or custom)*
 ---
 
 ## 📸 Demo & Preview  
-👉 [Live Demo]
+[View Demo](https://bill-divider-splitter-javascript.netlify.app/)
 
 ## 📸 Preview
 ![Bill Divider Demo](/assests/project-demo.png)
@@ -37,4 +37,4 @@ This app helps users quickly **split bills**, **add tips (predefined or custom)*
 ### 1. Clone the Repository  
 ```bash
 git clone https://github.com/dharamdan01/bill-divider-splitter.git
-cd bill-divider-app
+cd bill-divider-splitter-app
